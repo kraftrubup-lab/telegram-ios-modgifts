@@ -17,7 +17,7 @@ jobs:
     # Do not move this to macos-latest (Xcode 26.x): the minor mismatch makes ibtool report
     # "iOS 27 Platform Not Installed". If the standard runner runs out of RAM/disk, switch the
     # label to `xcode-27-xlarge` (paid) — see README "Troubleshooting".
-    runs-on: xcode-27
+    runs-on: macos-15
     timeout-minutes: 720
 
     env:
